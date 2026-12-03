@@ -12,4 +12,6 @@ To start the development server, use `yarn start` (or `npm start`).
 
 To create a production build in the `build/` folder, use `yarn build` (or `npm run build`).
 
+This is a test.
+
 ![Preview](todoist-preview.png?raw=true)
